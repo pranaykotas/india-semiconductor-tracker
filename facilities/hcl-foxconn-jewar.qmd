@@ -1,5 +1,7 @@
 ---
 title: "HCL-Foxconn JV OSAT"
+pagetitle: "HCL-Foxconn JV OSAT, Jewar (Uttar Pradesh): Status & Timeline"
+description: "HCL-Foxconn JV OSAT in Jewar, Uttar Pradesh: assembly & packaging unit by HCL-Foxconn JV. Status: Under Construction. Investment: ₹3,700 crore. A joint venture between HCL Group and Foxconn (Taiwan) — India's largest contract manufacturer entering semiconductors."
 subtitle: "HCL-Foxconn JV | Assembly & Packaging"
 date: last-modified
 ---
@@ -43,7 +45,7 @@ Foxconn is the world's largest electronics manufacturer (it assembles iPhones) a
 Benchmarked against a 3nm fab (5/5).
 
 ### Timeliness
-<span class="slippage-badge badge-on-track">On track</span>
+<span class="slippage-badge badge-minor-delay">0.5m overdue ↗</span>
 
 
 :::

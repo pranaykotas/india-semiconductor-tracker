@@ -1,5 +1,7 @@
 ---
 title: "CeNSE nanofab & GaN centre (IISc)"
+pagetitle: "CeNSE nanofab & GaN centre (IISc), Bengaluru (Karnataka): Status & Timeline"
+description: "CeNSE nanofab & GaN centre (IISc) in Bengaluru, Karnataka: research fab unit by Indian Institute of Science. Status: Operational. Investment: Strategic / Government funded. IISc's Centre for Nano Science and Engineering (CeNSE) houses India's main academic nanofabrication facility and, since 2022..."
 subtitle: "Indian Institute of Science | Research Fab"
 date: last-modified
 ---

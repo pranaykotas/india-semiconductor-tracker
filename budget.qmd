@@ -1,5 +1,7 @@
 ---
 title: "Policy & Budget"
+pagetitle: "India Semiconductor Mission Budget: ISM 1.0 vs ISM 2.0 Outlay and Spending"
+description: "How much India is spending on chips: ISM 1.0 (₹76,000 crore, launched Dec 2021) and ISM 2.0 (₹1,27,500 crore, approved July 2026), with year-by-year budget estimates vs actual spending for fabs, packaging, display and design (DLI) schemes."
 subtitle: "Tracking government spending on India's semiconductor industrial policy"
 date: last-modified
 ---

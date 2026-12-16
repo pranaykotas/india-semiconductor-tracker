@@ -1,5 +1,7 @@
 ---
 title: "ASIP Advanced Packaging"
+pagetitle: "ASIP Advanced Packaging, Visakhapatnam (Andhra Pradesh): Status & Timeline"
+description: "ASIP Advanced Packaging in Visakhapatnam, Andhra Pradesh: assembly & packaging unit by Advanced System In Package Technologies Pvt Ltd (ASIPTPL). Status: Under Construction. Investment: ₹2,500 crore. Andhra Pradesh's first ISM-approved semiconductor project. 30-acre facility at Tarluvada, built w..."
 subtitle: "Advanced System In Package Technologies Pvt Ltd (ASIPTPL) | Assembly & Packaging"
 date: last-modified
 ---

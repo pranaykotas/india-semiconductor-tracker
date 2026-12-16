@@ -1,5 +1,7 @@
 ---
 title: "Kaynes Semicon OSAT Facility"
+pagetitle: "Kaynes Semicon OSAT Facility, Sanand (Gujarat): Status & Timeline"
+description: "Kaynes Semicon OSAT Facility in Sanand, Gujarat: assembly & packaging unit by Kaynes Semicon Pvt Ltd. Status: Operational. Investment: ₹3,307 crore. An Indian EMS company that successfully pivoted into semiconductor OSAT — proof that domestic firms can compete in chipmaking."
 subtitle: "Kaynes Semicon Pvt Ltd | Assembly & Packaging"
 date: last-modified
 ---

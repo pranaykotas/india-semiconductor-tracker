@@ -1,5 +1,7 @@
 ---
 title: "CDIL Semiconductor Facility"
+pagetitle: "CDIL Semiconductor Facility, Mohali (Punjab): Status & Timeline"
+description: "CDIL Semiconductor Facility in Mohali, Punjab: assembly & packaging unit by Continental Device India Ltd. Status: Approved. Investment: ₹117 crore. Brownfield expansion of CDIL's existing discrete-semiconductor plant at Mohali (founded 1964) — not a new facility. A survivor of India's earlier, fa..."
 subtitle: "Continental Device India Ltd | Assembly & Packaging"
 date: last-modified
 ---

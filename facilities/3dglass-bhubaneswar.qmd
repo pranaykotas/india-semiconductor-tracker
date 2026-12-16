@@ -1,5 +1,7 @@
 ---
 title: "3D Glass Solutions Packaging"
+pagetitle: "3D Glass Solutions Packaging, Bhubaneswar (Odisha): Status & Timeline"
+description: "3D Glass Solutions Packaging in Bhubaneswar, Odisha: assembly & packaging unit by 3D Glass Solutions Inc.. Status: Under Construction. Investment: ₹1,943 crore. Brings next-generation glass packaging technology to India — a frontier area even globally."
 subtitle: "3D Glass Solutions Inc. | Assembly & Packaging"
 date: last-modified
 ---

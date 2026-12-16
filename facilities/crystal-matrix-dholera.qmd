@@ -1,5 +1,7 @@
 ---
 title: "Crystal Matrix Mini/Micro-LED Fab"
+pagetitle: "Crystal Matrix Mini/Micro-LED Fab, Dholera (Gujarat): Status & Timeline"
+description: "Crystal Matrix Mini/Micro-LED Fab in Dholera, Gujarat: compound semiconductor unit by Crystal Matrix Limited. Status: Approved. Investment: ₹3,068 crore. India's first dedicated Mini/Micro-LED display manufacturing project. It pushes the tracker beyond conventional chip packaging into a higher-va..."
 subtitle: "Crystal Matrix Limited | Compound Semiconductor"
 date: last-modified
 ---

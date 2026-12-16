@@ -1,5 +1,7 @@
 ---
 title: "GAETEC"
+pagetitle: "GAETEC, Hyderabad (Telangana): Status & Timeline"
+description: "GAETEC in Hyderabad, Telangana: compound semiconductor unit by Gallium Arsenide Enabling Tech Centre. Status: Operational. Investment: Strategic / Government funded. India's strategic Gallium Arsenide fab — produces radar and electronic warfare chips for defence."
 subtitle: "Gallium Arsenide Enabling Tech Centre | Compound Semiconductor"
 date: last-modified
 ---

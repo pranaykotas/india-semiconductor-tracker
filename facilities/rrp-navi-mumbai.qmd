@@ -1,5 +1,7 @@
 ---
 title: "RRP Electronics Semiconductor Campus"
+pagetitle: "RRP Electronics Semiconductor Campus, Navi Mumbai (Maharashtra): Status & Timeline"
+description: "RRP Electronics Semiconductor Campus in Navi Mumbai, Maharashtra: assembly & packaging unit by RRP Electronics Ltd. Status: Announced. Investment: ₹12,035 crore. The first semiconductor fab proposal in Maharashtra — but surrounded by significant feasibility questions."
 subtitle: "RRP Electronics Ltd | Assembly & Packaging"
 date: last-modified
 ---

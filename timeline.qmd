@@ -1,5 +1,7 @@
 ---
 title: "Project Timeline"
+pagetitle: "India Semiconductor Projects Timeline: Start Dates, Delays and Completion Targets"
+description: "Milestones, construction progress and expected completion dates for every semiconductor fab and chip packaging (OSAT/ATMP) plant in India, including Micron, Tata, Kaynes and CG Semi, with months of delay tracked against official targets."
 subtitle: "Milestones and expected completion dates for India's semiconductor facilities"
 date: last-modified
 ---

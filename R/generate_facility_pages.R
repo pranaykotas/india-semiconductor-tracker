@@ -23,6 +23,8 @@ if (!dir.exists("facilities")) dir.create("facilities")
 # Template for the facility page — narrative-first design
 template <- '---
 title: "{name}"
+pagetitle: "{seo_title}"
+description: "{seo_desc}"
 subtitle: "{company} | {type}"
 date: last-modified
 ---
@@ -207,7 +209,19 @@ for (i in 1:nrow(facilities)) {
   what_it_makes <- if (nchar(f$what_it_makes) > 0) f$what_it_makes else "*Details coming soon.*"
   why_it_matters <- if (nchar(f$why_it_matters) > 0) f$why_it_matters else "*Details coming soon.*"
 
+  # Search-result title and snippet: lead with company + place names people
+  # actually search for (e.g. "tsat jagiroad"), then status and investment.
+  yaml_safe <- function(x) gsub('"', "'", x, fixed = TRUE)
+  seo_title <- yaml_safe(paste0(f$name, ", ", f$city, " (", f$state, "): Status & Timeline"))
+  seo_desc_full <- paste0(
+    f$name, " in ", f$city, ", ", f$state, ": ", tolower(f$type), " unit by ", f$company,
+    ". Status: ", f$status, ". Investment: ", investment_text, ". ", significance
+  )
+  seo_desc <- yaml_safe(if (nchar(seo_desc_full) > 300) paste0(substr(seo_desc_full, 1, 297), "...") else seo_desc_full)
+
   page_content <- glue(template,
+    seo_title = seo_title,
+    seo_desc = seo_desc,
     name = f$name,
     company = f$company,
     type = f$type,

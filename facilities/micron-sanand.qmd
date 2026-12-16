@@ -1,5 +1,7 @@
 ---
 title: "Micron ATMP Facility"
+pagetitle: "Micron ATMP Facility, Sanand (Gujarat): Status & Timeline"
+description: "Micron ATMP Facility in Sanand, Gujarat: assembly & packaging unit by Micron Technology. Status: Operational. Investment: ₹22,516 crore. India's first operational semiconductor facility. Proved that a global chipmaker would bet on India."
 subtitle: "Micron Technology | Assembly & Packaging"
 date: last-modified
 ---

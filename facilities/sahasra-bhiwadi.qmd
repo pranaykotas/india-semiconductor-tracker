@@ -1,5 +1,7 @@
 ---
 title: "Sahasra Semiconductors ATMP/OSAT"
+pagetitle: "Sahasra Semiconductors ATMP/OSAT, Bhiwadi (Rajasthan): Status & Timeline"
+description: "Sahasra Semiconductors ATMP/OSAT in Bhiwadi, Rajasthan: assembly & packaging unit by Sahasra Semiconductors Pvt. Ltd.. Status: Operational. Investment: ₹150 crore. A small, export-led packaging unit in the ELCINA electronics cluster at Bhiwadi, Rajasthan's first semiconductor plant. PIB calls it ..."
 subtitle: "Sahasra Semiconductors Pvt. Ltd. | Assembly & Packaging"
 date: last-modified
 ---

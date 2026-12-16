@@ -1,5 +1,7 @@
 ---
 title: "Suchi Semicon OSAT Facility"
+pagetitle: "Suchi Semicon OSAT Facility, Surat (Gujarat): Status & Timeline"
+description: "Suchi Semicon OSAT Facility in Surat, Gujarat: assembly & packaging unit by Suchi Semicon Private Limited. Status: Operational. Investment: ₹868 crore. Brings a domestic Indian player into scaled discrete-semiconductor packaging with explicit ISM backing. It also broadens India's back-end ecosyst..."
 subtitle: "Suchi Semicon Private Limited | Assembly & Packaging"
 date: last-modified
 ---

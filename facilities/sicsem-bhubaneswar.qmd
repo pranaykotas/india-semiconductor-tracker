@@ -1,5 +1,7 @@
 ---
 title: "SicSem Silicon Carbide Fab"
+pagetitle: "SicSem Silicon Carbide Fab, Bhubaneswar (Odisha): Status & Timeline"
+description: "SicSem Silicon Carbide Fab in Bhubaneswar, Odisha: compound semiconductor unit by SicSem Private Limited. Status: Approved. Investment: ₹2,066 crore. India's first commercial Silicon Carbide fab. A critical technology for defence, EVs, and power infrastructure."
 subtitle: "SicSem Private Limited | Compound Semiconductor"
 date: last-modified
 ---

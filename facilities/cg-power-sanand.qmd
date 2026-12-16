@@ -1,5 +1,7 @@
 ---
 title: "CG Semi OSAT Facility"
+pagetitle: "CG Semi OSAT Facility, Sanand (Gujarat): Status & Timeline"
+description: "CG Semi OSAT Facility in Sanand, Gujarat: assembly & packaging unit by CG Power & Industrial Solutions. Status: Operational. Investment: ₹7,600 crore. Murugappa Group's OSAT facility, built with Renesas and Stars Microelectronics partnerships. Began exporting assembled chips to Malaysia ahead of ..."
 subtitle: "CG Power & Industrial Solutions | Assembly & Packaging"
 date: last-modified
 ---

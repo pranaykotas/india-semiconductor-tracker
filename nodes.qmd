@@ -1,5 +1,7 @@
 ---
 title: "Technology Nodes"
+pagetitle: "28nm to 90nm: Where India's Chip Fabs Fit in the Global Technology Node Landscape"
+description: "Why India's first fab (Tata-PSMC, Dholera) targets 28nm to 90nm chips, which products use these mature nodes, how they compare with leading-edge 3nm to 7nm chips, and the risk of a China shock in mature-node supply."
 subtitle: "Where India's semiconductor facilities fit in the global landscape"
 date: last-modified
 ---

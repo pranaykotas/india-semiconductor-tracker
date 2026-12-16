@@ -1,5 +1,7 @@
 ---
 title: "Tata Electronics Semiconductor Fab"
+pagetitle: "Tata Electronics Semiconductor Fab, Dholera (Gujarat): Status & Timeline"
+description: "Tata Electronics Semiconductor Fab in Dholera, Gujarat: fab unit by Tata Electronics (TEPL). Status: Under Construction. Investment: ₹91,000 crore. India's first commercial semiconductor fabrication plant. The most ambitious and complex project in the ISM portfolio."
 subtitle: "Tata Electronics (TEPL) | Fab"
 date: last-modified
 ---

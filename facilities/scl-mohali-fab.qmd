@@ -1,5 +1,7 @@
 ---
 title: "Semi-Conductor Laboratory (SCL)"
+pagetitle: "Semi-Conductor Laboratory (SCL), Mohali (Punjab): Status & Timeline"
+description: "Semi-Conductor Laboratory (SCL) in Mohali, Punjab: fab unit by Government of India (MeitY). Status: Operational. Investment: Strategic / Government funded. India's only existing semiconductor fab — a government facility dating to the 1980s. Produces chips for strategic (defence/space) applications."
 subtitle: "Government of India (MeitY) | Fab"
 date: last-modified
 ---
