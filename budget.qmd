@@ -34,6 +34,10 @@ India's semiconductor industrial policy has evolved through three distinct phase
 | **Dec 2021** | **ISM 1.0 launched** | ₹76,000 crore outlay to build domestic semiconductor manufacturing. Schemes for fabs, ATMP/OSAT, display fabs, and the Design-Linked Incentive (DLI) scheme for fabless startups. |
 | **Sep 2022** | **ISM 1.0 revised** | Scheme restructured after initial rounds attracted limited credible interest. Modified Semicon India Programme with revised incentive structures and eligibility criteria. |
 | **Jul 15, 2026** | **ISM 2.0 approved** | Union Cabinet approves Semicon 2.0 with ₹1,27,500 crore outlay — a six-pillar strategy covering design, equipment & materials, new fabs, ATMP expansion, R&D, and talent development. Programme timeline extended from 5 to 12 years. |
+| **Aug 31, 2026** | **ISM 2.0 notified** | Scheme guidelines notified: 40% support for 300 mm silicon fabs, 35% for compound-semiconductor and display fabs, 35% for advanced and 25% for legacy packaging, and support for design, equipment, R&D and talent. Projects above ₹500 crore and all fabs go to the Union Cabinet. |
+| **Sep 17, 2026** | **Semicon 2.0 roadmap unveiled** | PM opens SEMICON India 2026 and inaugurates commercial lines at CDIL (Mohali) and Suchi (Surat). Five of the 12 ISM 1.0 units, all assembly and packaging, are now in commercial production; no fab yet. Mission budget put at USD 13.5 billion. |
+| **Nov 6, 2026** | **Manufacturing guidelines released** | Guidelines for Pillars 2–4 (equipment & materials, fabs, packaging) launched; applications open on the ISM portal. |
+| **Dec 19, 2026** | **Design guidelines released** | Pillar 1 (Design) guidelines launched; applications open for the first four pillars (design, equipment & materials, fabs, packaging) on the ISM website. Stated goal: an Indian firm among the world's top five fabless companies within 10 years. |
 
 ---
 

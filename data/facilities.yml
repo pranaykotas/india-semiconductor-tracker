@@ -609,7 +609,7 @@ facilities:
     capability: "High-power discrete semiconductors — MOSFETs, IGBTs, Schottky bypass diodes, transistors, in Silicon and Silicon Carbide (158.38M units/year)"
     investment:
       total_inr: 117
-    status: "Approved"
+    status: "Operational"
     narrative:
       significance: "Brownfield expansion of CDIL's existing discrete-semiconductor plant at Mohali (founded 1964) — not a new facility. A survivor of India's earlier, failed semiconductor attempts, now scaling up under ISM."
       what_it_makes: "High-power discrete semiconductor devices — MOSFETs, IGBTs, Schottky bypass diodes, and transistors — in both Silicon and Silicon Carbide, for automotive electronics (including EVs and charging infrastructure), renewable energy systems, power conversion, industrial applications, and communication infrastructure."
@@ -617,6 +617,12 @@ facilities:
     milestones:
       - date: "2025-08-01"
         event: "Approved by Union Cabinet under ISM"
+      - date: "2026-09-17"
+        event: "PM virtually inaugurates the new ISM-supported commercial production line for discrete devices at CDIL's existing Mohali plant (SEMICON India 2026); with Suchi, five ISM units are now in commercial production, all assembly/packaging"
+        source:
+          url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726"
+          title: "PIB: PM inaugurates SEMICON India 2026, launches new commercial production lines"
+          date: "2026-09-17"
     complexity:
       technology_difficulty: 1
       foreign_dependence: 1
@@ -625,10 +631,14 @@ facilities:
       announced: "2025-08-01"
       approved: "2025-08-01"
       original_expected_completion: "2026-08-01"
+      date_completion: "2026-09-17"
     sources:
       - url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128468"
         title: "PIB: SEMICON India 2025 factsheet"
         date: "2025-09-01"
+      - url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726"
+        title: "PIB: PM inaugurates SEMICON India 2026; commercial production lines at CDIL and Suchi"
+        date: "2026-09-17"
 
   - id: asip-andhra-pradesh
     name: "ASIP Advanced Packaging"

@@ -45,7 +45,7 @@ Foxconn is the world's largest electronics manufacturer (it assembles iPhones) a
 Benchmarked against a 3nm fab (5/5).
 
 ### Timeliness
-<span class="slippage-badge badge-minor-delay">0.5m overdue ↗</span>
+<span class="slippage-badge badge-minor-delay">0.6m overdue ↗</span>
 
 
 :::

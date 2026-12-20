@@ -1,7 +1,7 @@
 ---
 title: "CDIL Semiconductor Facility"
 pagetitle: "CDIL Semiconductor Facility, Mohali (Punjab): Status & Timeline"
-description: "CDIL Semiconductor Facility in Mohali, Punjab: assembly & packaging unit by Continental Device India Ltd. Status: Approved. Investment: ₹117 crore. Brownfield expansion of CDIL's existing discrete-semiconductor plant at Mohali (founded 1964) — not a new facility. A survivor of India's earlier, fa..."
+description: "CDIL Semiconductor Facility in Mohali, Punjab: assembly & packaging unit by Continental Device India Ltd. Status: Operational. Investment: ₹117 crore. Brownfield expansion of CDIL's existing discrete-semiconductor plant at Mohali (founded 1964) — not a new facility. A survivor of India's earlier,..."
 subtitle: "Continental Device India Ltd | Assembly & Packaging"
 date: last-modified
 ---
@@ -30,7 +30,7 @@ CDIL has been making semiconductors in India since 1964, long before the current
 | **Partners** | None |
 | **Type** | Assembly & Packaging |
 | **Capability** | High-power discrete semiconductors — MOSFETs, IGBTs, Schottky bypass diodes, transistors, in Silicon and Silicon Carbide (158.38M units/year) |
-| **Status** | Approved |
+| **Status** | Operational |
 | **Investment** | ₹117 crore |
 | **Location** | Mohali, Punjab |
 | **Category** | Commercial (ISM Approved) |
@@ -45,15 +45,17 @@ CDIL has been making semiconductors in India since 1964, long before the current
 Benchmarked against a 3nm fab (5/5).
 
 ### Timeliness
-<span class="slippage-badge badge-on-track">On track</span>
+<span class="slippage-badge badge-minor-delay">1.5m slip → FY2026-27</span>
 
 
+Revised target: FY2026-27 (Sep 2026)
 :::
 :::
 
 ## Project Timeline
 
 - **01 Aug 2025** — Approved by Union Cabinet under ISM
+- **17 Sep 2026** — PM virtually inaugurates commercial production line for discrete devices at SEMICON India 2026; with Suchi, takes ISM units in commercial production to five (all ATMP)
 
 
 
@@ -62,6 +64,7 @@ Benchmarked against a 3nm fab (5/5).
 ## Sources
 
 - [PIB: SEMICON India 2025 factsheet](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128468) (01 Sep 2025)
+- [PIB: PM inaugurates SEMICON India 2026; commercial production lines at CDIL and Suchi](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726) (17 Sep 2026)
 
 ---
 
