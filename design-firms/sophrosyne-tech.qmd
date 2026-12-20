@@ -41,7 +41,7 @@ SPARSH ultra-low-power biosensing SoCs for medical wearables; v1 captures ECG, v
 - **Domain difficulty 3/5:** Ultra-low-power biosensing analog front-end SoC for medical wearables.
 - **IP ownership 3/5:** Own SPARSH SoC design; IP mix not detailed.
 - **Design completeness 4/5:** SPARSH v1 ECG chip taped out on TSMC 65nm in April 2026 and validated.
-- **Market readiness 2/5:** Validated v1 silicon, no customers yet; v2 multi-vital chip still to come.
+- **Market readiness 2/5:** Validated v1 ECG chip, no customers named; v2 in 2027, production planned for 2H 2027-28.
 
 ## Sources
 
@@ -50,6 +50,7 @@ SPARSH ultra-low-power biosensing SoCs for medical wearables; v1 captures ECG, v
 - [Sophrosyne Technologies home (Bengaluru address)](https://sophrosynetechnologies.com/)
 - [Sophrosyne - Founder's Profile](https://sophrosynetechnologies.com/founders-profile)
 - [Healthcare semiconductor startup sets up major R&D centre in Udupi (NewsKarnataka)](https://newskarnataka.com/karnataka/udupi/healthcare-semiconductor-startup-sets-up-major-rd-centre-in-udupi/22122025/) (22 Dec 2025)
+- [PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 
 ---
 

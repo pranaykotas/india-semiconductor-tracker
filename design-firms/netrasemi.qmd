@@ -40,8 +40,8 @@ Edge-AI SoCs and chiplets: NETRA A2000 (12 TOPS) and R1000 (1 TOPS edge MCU), pl
 
 - **Domain difficulty 4/5:** Edge-AI vision SoCs with vector processing on 12nm.
 - **IP ownership 4/5:** Own NETRA family of edge-AI SoCs and chiplets.
-- **Design completeness 4/5:** NETRA A2000 on TSMC 12nm reached silicon bring-up.
-- **Market readiness 3/5:** A2000 launched for customer trials in May 2026; commercial production targeted for late 2026-27.
+- **Design completeness 4/5:** NETRA A2000 on TSMC 12nm validated in silicon; evaluation kits with customers (PIB, Dec 2026).
+- **Market readiness 3/5:** Customer evaluations; a Japanese auto supplier is designing a driver-monitoring system on it for production by end-2027.
 
 ## Sources
 
@@ -51,6 +51,7 @@ Edge-AI SoCs and chiplets: NETRA A2000 (12 TOPS) and R1000 (1 TOPS edge MCU), pl
 - [Netrasemi home page](https://netrasemi.com/)
 - [Netrasemi - About](https://netrasemi.com/about)
 - [Netrasemi - Products](https://netrasemi.com/productlist)
+- [PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 
 ---
 

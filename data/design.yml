@@ -185,7 +185,7 @@ design_firms:
   node_sophistication: null
   design_score:
     ip_ownership: 2
-    design_completeness: 2
+    design_completeness: 3
     domain_difficulty: 3
     market_readiness: 3
   dli:
@@ -220,12 +220,15 @@ design_firms:
   - url: https://chips-dli.gov.in/DLI/HomePage
     title: DLI Beneficiaries — Chips-DLI portal, MeitY
     date: '2026-11-26'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: https://www.indiesemic.com
   score_notes:
     ip_ownership: Modules built on others' chips, including C-DAC's VEGA processor; own RISC-V MCU only at prototype.
-    design_completeness: Own 32-bit RISC-V MCU is at prototype stage; the shipping products are modules.
+    design_completeness: Secure 64-bit MCU taped out at GlobalFoundries 55nm in November 2026; wafers due February 2027.
     domain_difficulty: RF connectivity modules and a low-cost RISC-V MCU; moderate mixed-signal and digital work.
-    market_readiness: About 60,000 certified modules shipped in a year, though not its own silicon.
+    market_readiness: Over 80,000 certified modules sold to 80+ customers, though not its own silicon (PIB, Dec 2026).
 - id: mindgrove
   name: Mindgrove Technologies
   category: Indian Fabless
@@ -500,17 +503,20 @@ design_firms:
   - url: https://circuitdigest.com/news/morphing-machines-unveils-mudra-1-first-silicon-for-an-architecture-aiming-for-asic-performance-fpga-flexibility
     title: Morphing Machines Unveils MuDRA-1, First Silicon (CircuitDigest)
     date: '2026-09-24'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   design_score:
     ip_ownership: 5
-    design_completeness: 3
+    design_completeness: 4
     domain_difficulty: 5
     market_readiness: 2
   website: https://morphing.in/
   score_notes:
     ip_ownership: Own REDEFINE reconfigurable architecture, rooted in founders' IISc research.
-    design_completeness: MuDRA-1 test chip taped out on TSMC 28nm; bring-up still pending.
+    design_completeness: MuDRA-1 (TSMC 28nm) brought up in two days in December 2026, running AI, 5G and encryption workloads.
     domain_difficulty: Many-core reconfigurable REDEFINE processors for AI and signal processing.
-    market_readiness: Test chip only; commercial MuDRA planned for late 2027.
+    market_readiness: Pilot orders expected in 2027; no customers yet.
 - id: wisig
   name: WiSig Networks
   category: Indian Fabless
@@ -701,17 +707,20 @@ design_firms:
   - url: https://www.mwrf.com/companies/company/55387745/fermionic-design
     title: Fermionic Design - Microwaves & RF company directory
     date: null
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   design_score:
     ip_ownership: 4
-    design_completeness: 4
+    design_completeness: 5
     domain_difficulty: 5
-    market_readiness: 3
+    market_readiness: 4
   website: https://fermionicdesign.com/
   score_notes:
     ip_ownership: Own FD3R4411 4-channel X-band beamformer design.
-    design_completeness: FD3R4411 beamformer heading to staggered volume production with Tata Electronics assembly.
+    design_completeness: FD3R4411 beamformer is a commercial product, listed on GeM and DigiKey (PIB, Dec 2026).
     domain_difficulty: X-band 8-12 GHz RF beamformer ICs for phased-array radar and satcom.
-    market_readiness: Volume production announced from Q4 2025, but only in a company press release.
+    market_readiness: Repeat customers among Indian and overseas radar makers (PIB, Dec 2026); volumes not disclosed.
 - id: netrasemi
   name: Netrasemi
   category: Indian Fabless
@@ -769,6 +778,9 @@ design_firms:
   - url: https://netrasemi.com/productlist
     title: Netrasemi - Products
     date: null
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   design_score:
     ip_ownership: 4
     design_completeness: 4
@@ -777,9 +789,10 @@ design_firms:
   website: https://netrasemi.com/
   score_notes:
     ip_ownership: Own NETRA family of edge-AI SoCs and chiplets.
-    design_completeness: NETRA A2000 on TSMC 12nm reached silicon bring-up.
+    design_completeness: NETRA A2000 on TSMC 12nm validated in silicon; evaluation kits with customers (PIB, Dec 2026).
     domain_difficulty: Edge-AI vision SoCs with vector processing on 12nm.
-    market_readiness: A2000 launched for customer trials in May 2026; commercial production targeted for late 2026-27.
+    market_readiness: Customer evaluations; a Japanese auto supplier is designing a driver-monitoring system on it for production
+      by end-2027.
 - id: sandlogic
   name: Sandlogic Technologies
   category: Indian Fabless
@@ -935,6 +948,9 @@ design_firms:
   - url: https://www.tribuneindia.com/news/business/vervesemi-microelectronics-unveils-portfolio-of-ics-to-strengthen-indias-semiconductor-self-reliance
     title: Vervesemi unveils portfolio of ICs (Tribune)
     date: '2025-08-22'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: http://www.vervesemi.com/
   design_score:
     ip_ownership: 4
@@ -943,9 +959,10 @@ design_firms:
     market_readiness: 3
   score_notes:
     ip_ownership: Own portfolio of 110+ analog IP blocks.
-    design_completeness: ICs at sampling stage in 2025-26 implies working silicon; no tape-out dates published.
+    design_completeness: Five chips fabricated at UMC and TSMC; first lot of about 1 lakh microcontrollers ready (PIB, Dec
+      2026).
     domain_difficulty: Analog and mixed-signal motor-control MCUs, analog front-ends and data converters.
-    market_readiness: Motor-control and metering ICs described as at sampling stage in 2025-26.
+    market_readiness: Silicon in hand but production planned only for 2027.
 - id: mbit-wireless
   name: MBit Wireless
   category: Indian Fabless
@@ -1894,6 +1911,9 @@ design_firms:
   - url: https://newskarnataka.com/karnataka/udupi/healthcare-semiconductor-startup-sets-up-major-rd-centre-in-udupi/22122025/
     title: Healthcare semiconductor startup sets up major R&D centre in Udupi (NewsKarnataka)
     date: '2025-12-22'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: https://sophrosynetechnologies.com/
   design_score:
     ip_ownership: 3
@@ -1904,7 +1924,7 @@ design_firms:
     ip_ownership: Own SPARSH SoC design; IP mix not detailed.
     design_completeness: SPARSH v1 ECG chip taped out on TSMC 65nm in April 2026 and validated.
     domain_difficulty: Ultra-low-power biosensing analog front-end SoC for medical wearables.
-    market_readiness: Validated v1 silicon, no customers yet; v2 multi-vital chip still to come.
+    market_readiness: Validated v1 ECG chip, no customers named; v2 in 2027, production planned for 2H 2027-28.
 - id: qualcomm-india
   name: Qualcomm India
   category: GCC Design Centre
@@ -3408,6 +3428,9 @@ design_firms:
   - url: https://www.indiandefensenews.in/2026/06/aheesa-tapes-out-indias-first-risc-v.html
     title: Aheesa tapes out India's first RISC-V broadband network SoC (Indian Defence News)
     date: null
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: https://www.aheesa.com
   design_score:
     ip_ownership: 3
@@ -3418,7 +3441,7 @@ design_firms:
     ip_ownership: Built on C-DAC's VEGA core; about 60% of the chip is licensed IP.
     design_completeness: VIHAAN-I taped out on UMC 28nm in January 2026; first-pass silicon success in August 2026.
     domain_difficulty: GPON/EPON broadband network SoC built on RISC-V.
-    market_readiness: Production tape-out targeted for 2027; no customer shipments yet.
+    market_readiness: Reference platforms being launched; commercial launch planned for 2027 (PIB, Dec 2026).
 - id: multi-nano-sense
   name: Multi Nano Sense Technologies
   category: Indian Fabless
@@ -3518,17 +3541,20 @@ design_firms:
   - url: https://www.infyner.com/company/incise-infotech/U46521DL2010PLC204618
     title: Incise Infotech Limited - company overview (Infyner, MCA data)
     date: '2025-12-23'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: https://incise.in
   design_score:
     ip_ownership: 2
-    design_completeness: 2
+    design_completeness: 4
     domain_difficulty: 2
     market_readiness: 2
   score_notes:
     ip_ownership: Mainly a design-services and verification-IP firm; INC2106 is its only own chip.
-    design_completeness: INC2106 LED driver is the DLI project; no tape-out reported.
+    design_completeness: INC2106 LED driver silicon validated on a 9 W bulb (PIB, Dec 2026).
     domain_difficulty: Linear LED driver IC; simple power analog.
-    market_readiness: No product shipments reported; smallest PDLI outlay at Rs 4.28 crore.
+    market_readiness: Volume production planned for 2027; no customers named.
 - id: bharat-semi
   name: Bharat Semi (3rdiTech, DV2JS Innovation)
   category: Indian Fabless
@@ -3869,9 +3895,9 @@ design_firms:
   node_sophistication: null
   design_score:
     ip_ownership: 4
-    design_completeness: 1
+    design_completeness: 2
     domain_difficulty: 3
-    market_readiness: 1
+    market_readiness: 2
   dli:
     approved: false
     product: null
@@ -3891,12 +3917,16 @@ design_firms:
   - url: https://chips-dli.gov.in/DLI/HomePage
     title: DLI Beneficiaries — Chips-DLI portal, MeitY
     date: '2026-11-26'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: https://mosartsemi.com
   score_notes:
     ip_ownership: Own single-chip BMS SoC design by TI, Micron and ams OSRAM veterans.
-    design_completeness: Pre-silicon; BMS SoC still in development.
+    design_completeness: Working demonstrator of its 36-cell BMS chip; tape-out at GlobalFoundries 55nm planned for 2027 (PIB,
+      Dec 2026).
     domain_difficulty: Automotive-grade battery-management SoC and power-conversion ICs.
-    market_readiness: Pre-silicon; set up in 2025.
+    market_readiness: Letters of intent from Ather Energy and Adani New Industries; samples due March 2027.
 - id: optoml
   name: optoML
   category: Indian Fabless
@@ -3918,9 +3948,9 @@ design_firms:
   node_sophistication: 12nm
   design_score:
     ip_ownership: 4
-    design_completeness: 3
+    design_completeness: 4
     domain_difficulty: 5
-    market_readiness: 1
+    market_readiness: 3
   dli:
     approved: false
     product: null
@@ -3940,12 +3970,15 @@ design_firms:
   - url: https://chips-dli.gov.in/DLI/HomePage
     title: DLI Beneficiaries — Chips-DLI portal, MeitY
     date: '2026-11-26'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled'
+    date: '2026-12-19'
   website: https://opto-ml.com
   score_notes:
     ip_ownership: Own Palani platform architecture.
-    design_completeness: 12nm FinFET test chip taped out at TSMC, announced February 2026.
+    design_completeness: 12nm in-memory-compute test chip worked first time and runs image and language models (PIB, Dec 2026).
     domain_difficulty: Analog in-memory-compute NPUs with chip-to-chip optical links.
-    market_readiness: Test chip only; no samples or customers reported.
+    market_readiness: Paid pilot with Tube Investments; next chip planned for 2027.
 - id: orvis-semi
   name: Orvis Semi
   category: Indian Fabless

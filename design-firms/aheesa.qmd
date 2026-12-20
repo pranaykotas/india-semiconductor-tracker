@@ -41,7 +41,7 @@ GPON/EPON optical network terminal SoCs integrating compute, broadband access an
 - **Domain difficulty 3/5:** GPON/EPON broadband network SoC built on RISC-V.
 - **IP ownership 3/5:** Built on C-DAC's VEGA core; about 60% of the chip is licensed IP.
 - **Design completeness 4/5:** VIHAAN-I taped out on UMC 28nm in January 2026; first-pass silicon success in August 2026.
-- **Market readiness 2/5:** Production tape-out targeted for 2027; no customer shipments yet.
+- **Market readiness 2/5:** Reference platforms being launched; commercial launch planned for 2027 (PIB, Dec 2026).
 
 ## Sources
 
@@ -50,6 +50,7 @@ GPON/EPON optical network terminal SoCs integrating compute, broadband access an
 - [Aheesa official site](https://www.aheesa.com)
 - [India's VIHAAN broadband chip achieves first-pass silicon success (Swarajya)](https://swarajyamag.com/amp/story/tech%2Findias-vihaan-broadband-chip-achieves-first-pass-silicon-success-production-tapeout-targeted-for-2027)
 - [Aheesa tapes out India's first RISC-V broadband network SoC (Indian Defence News)](https://www.indiandefensenews.in/2026/06/aheesa-tapes-out-indias-first-risc-v.html)
+- [PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 
 ---
 

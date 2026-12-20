@@ -40,8 +40,8 @@ Analog and mixed-signal ICs and IP: motor-control MCUs, analog front-ends, data 
 
 - **Domain difficulty 3/5:** Analog and mixed-signal motor-control MCUs, analog front-ends and data converters.
 - **IP ownership 4/5:** Own portfolio of 110+ analog IP blocks.
-- **Design completeness 4/5:** ICs at sampling stage in 2025-26 implies working silicon; no tape-out dates published.
-- **Market readiness 3/5:** Motor-control and metering ICs described as at sampling stage in 2025-26.
+- **Design completeness 4/5:** Five chips fabricated at UMC and TSMC; first lot of about 1 lakh microcontrollers ready (PIB, Dec 2026).
+- **Market readiness 3/5:** Silicon in hand but production planned only for 2027.
 
 ## Sources
 
@@ -49,6 +49,7 @@ Analog and mixed-signal ICs and IP: motor-control MCUs, analog front-ends, data 
 - [Vervesemi home](http://www.vervesemi.com/)
 - [Vervesemi Microelectronics unveils roadmap ICs (DQ India)](https://www.dqindia.com/esdm/vervesemi-microelectronics-unveils-roadmap-ics-to-strengthen-indias-semiconductor-self-reliance-9699506) (22 Aug 2025)
 - [Vervesemi unveils portfolio of ICs (Tribune)](https://www.tribuneindia.com/news/business/vervesemi-microelectronics-unveils-portfolio-of-ics-to-strengthen-indias-semiconductor-self-reliance) (22 Aug 2025)
+- [PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 
 ---
 

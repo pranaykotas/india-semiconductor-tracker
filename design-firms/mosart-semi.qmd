@@ -34,20 +34,21 @@ A single-chip battery-management system (BMS) SoC for EV and energy-storage batt
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Domain difficulty 3, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 1/5"><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 1/5 | Design completeness 1, market readiness 1 |
+| **Progress** | <span class="complexity-bar" title="Progress: 2/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span><span class="complexity-segment"></span><span class="complexity-segment"></span></span> 2/5 | Design completeness 2, market readiness 2 |
 
 **Why these scores**
 
 - **Domain difficulty 3/5:** Automotive-grade battery-management SoC and power-conversion ICs.
 - **IP ownership 4/5:** Own single-chip BMS SoC design by TI, Micron and ams OSRAM veterans.
-- **Design completeness 1/5:** Pre-silicon; BMS SoC still in development.
-- **Market readiness 1/5:** Pre-silicon; set up in 2025.
+- **Design completeness 2/5:** Working demonstrator of its 36-cell BMS chip; tape-out at GlobalFoundries 55nm planned for 2027 (PIB, Dec 2026).
+- **Market readiness 2/5:** Letters of intent from Ather Energy and Adani New Industries; samples due March 2027.
 
 ## Sources
 
 - [MOSart Semi — company site](https://mosartsemi.com/)
 - [The Startup Designing India's Next Battery Intelligence IC (EFY)](https://www.electronicsforyou.biz/startups/the-startup-designing-indias-next-battery-intelligence-ic/)
 - [DLI Beneficiaries — Chips-DLI portal, MeitY](https://chips-dli.gov.in/DLI/HomePage) (26 Nov 2026)
+- [PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 
 ---
 

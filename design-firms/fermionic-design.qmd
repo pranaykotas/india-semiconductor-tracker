@@ -34,20 +34,21 @@ X-band (8–12 GHz) beamformer and RF front-end ICs for phased-array radar, sate
 | | Score | Made up of |
 |---|---|---|
 | **Ambition** | <span class="complexity-bar" title="Ambition: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Domain difficulty 5, IP ownership 4 |
-| **Progress** | <span class="complexity-bar" title="Progress: 3.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 3.5/5 | Design completeness 4, market readiness 3 |
+| **Progress** | <span class="complexity-bar" title="Progress: 4.5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4.5/5 | Design completeness 5, market readiness 4 |
 
 **Why these scores**
 
 - **Domain difficulty 5/5:** X-band 8-12 GHz RF beamformer ICs for phased-array radar and satcom.
 - **IP ownership 4/5:** Own FD3R4411 4-channel X-band beamformer design.
-- **Design completeness 4/5:** FD3R4411 beamformer heading to staggered volume production with Tata Electronics assembly.
-- **Market readiness 3/5:** Volume production announced from Q4 2025, but only in a company press release.
+- **Design completeness 5/5:** FD3R4411 beamformer is a commercial product, listed on GeM and DigiKey (PIB, Dec 2026).
+- **Market readiness 4/5:** Repeat customers among Indian and overseas radar makers (PIB, Dec 2026); volumes not disclosed.
 
 ## Sources
 
 - [DLI — Applications approved for financial support (PDLI), MeitY](https://chips-dli.gov.in/DLI/financialSupport) (25 Nov 2026)
 - [Fermionic Design and Tata Electronics partner on 4-channel X-band beamformer IC (press release via Tribune)](https://www.tribuneindia.com/news/business/fermionic-design-and-tata-electronics-partner-to-deliver-indias-first-4-channel-x-band-beamformer-ic-for-phased-array-radar-applications) (11 Sep 2025)
 - [Fermionic Design - Microwaves & RF company directory](https://www.mwrf.com/companies/company/55387745/fermionic-design)
+- [PIB: Vaishnaw launches Design Pillar under Semicon 2.0; 10 Indian-designed chips unveiled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 
 ---
 
