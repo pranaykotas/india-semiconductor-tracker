@@ -88,7 +88,9 @@ design_firms:
   narrative:
     significance: Founded December 2024 in Bengaluru by ex-Intel and ex-AMD engineers Dheemanth Nagaraj (CEO), Ashok Jagannathan,
       Srikanth Nimmagadda and Rajesh Vivekanandham, with Vinod Dham ('Father of the Pentium') as founding advisor. Raised
-      an $8M seed round led by Peak XV Partners (January 2026). Pre-silicon.
+      an $8M seed round led by Peak XV Partners (January 2026). At the Semicon 2.0 design-pillar launch (December 2026), PIB
+      said it "chose to flip as an Indian company", citing Semicon 2.0, and is building a data-centre AI GPU; inference chip
+      first, then a training GPU. Not a DLI beneficiary. Pre-silicon.
     what_it_designs: Full-stack AI compute platform — custom GPU hardware plus software stack including compilers, libraries,
       system software, and AI frameworks.
   sources:
@@ -101,6 +103,9 @@ design_firms:
   - url: https://india.entrepreneur.com/news-and-trends/ai-semiconductor-startup-agrani-labs-secures-usd-8-mn-seed/502266
     title: AI Semiconductor Startup Agrani Labs Secures USD 8 Mn Seed Funding (Entrepreneur India)
     date: '2026-01-29'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Design Pillar launch under Semicon 2.0 (Agrani Labs flip)'
+    date: '2026-12-19'
   website: https://agranilabs.com
   score_notes:
     ip_ownership: Building its own GPU architecture and software stack from scratch.
