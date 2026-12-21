@@ -112,6 +112,60 @@ design_firms:
     design_completeness: Founded December 2024; described as pre-silicon.
     domain_difficulty: Custom AI GPU hardware with a full compiler and software stack.
     market_readiness: Pre-silicon; only an $8M seed round so far.
+- id: axiro-semiconductor
+  name: Axiro Semiconductor
+  category: Indian Fabless
+  dli_support: null
+  parent_company: null
+  parent_hq: null
+  founded: 2024
+  india_headcount: null
+  locations:
+  - city: Bengaluru
+    state: Karnataka
+    lat: 12.97
+    lon: 77.75
+  product_focus: RF front-end chips and GaAs power amplifiers for wireless infrastructure, satcom, radar and drones
+  application_domains:
+  - Telecom
+  - Satcom
+  - Defence
+  - RF
+  design_scope: Full chip
+  node_sophistication: null
+  design_score:
+    ip_ownership: 4
+    design_completeness: 5
+    domain_difficulty: 4
+    market_readiness: 5
+  score_notes:
+    ip_ownership: Owns the RF product line and IP bought from Renesas in 2024; how much is new Indian design is not disclosed.
+    design_completeness: Ships production RF chips, made at GlobalFoundries.
+    domain_difficulty: RF front-end and GaAs power amplifiers for base stations, satcom and radar.
+    market_readiness: Over 40 million RF chips shipped in 2026 (PIB, Dec 2026), though much of the product line came from
+      Renesas.
+  dli:
+    approved: false
+    product: null
+    grant_inr: null
+  narrative:
+    significance: Set up in December 2024 as a subsidiary of CG Power and Industrial Solutions (Murugappa Group), which also
+      runs the CG Semi OSAT at Sanand. Bought Renesas's RF components business (IP, assets and staff) and opened a fabless
+      design centre in Bengaluru in April 2025; CG Power has invested about $36M. Presented at the Semicon 2.0 design-pillar
+      launch (December 2026) as a deep-tech company, not a DLI beneficiary.
+    what_it_designs: RF chips and GaAs power amplifiers for wireless infrastructure, satellite communication, radar and drones;
+      fabless, with production at GlobalFoundries.
+  sources:
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Design Pillar launch under Semicon 2.0 (Axiro shipped 40M+ RF chips)'
+    date: '2026-12-19'
+  - url: https://www.murugappa.com/uploads/Axiro_launches_fabless_semiconductor_design_centre_in_Bengaluru_April_28_2025_ba6bd77106.pdf
+    title: 'Murugappa Group: Axiro launches fabless design centre in Bengaluru'
+    date: '2025-04-28'
+  - url: https://www.eeherald.com/section/news/p20250416nwaxiro.html
+    title: 'EE Herald: Axiro opens fabless design center in Bengaluru'
+    date: '2025-04-16'
+  website: null
 - id: signalchip
   name: Signalchip
   category: Indian Fabless

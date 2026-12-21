@@ -1,0 +1,59 @@
+---
+title: "Axiro Semiconductor"
+subtitle: "Indian Fabless"
+date: last-modified
+---
+
+::: {.callout-tip}
+## Why This Matters
+Set up in December 2024 as a subsidiary of CG Power and Industrial Solutions (Murugappa Group), which also runs the CG Semi OSAT at Sanand. Bought Renesas's RF components business (IP, assets and staff) and opened a fabless design centre in Bengaluru in April 2025; CG Power has invested about $36M. Presented at the Semicon 2.0 design-pillar launch (December 2026) as a deep-tech company, not a DLI beneficiary.
+:::
+
+## What does this firm design?
+
+RF chips and GaAs power amplifiers for wireless infrastructure, satellite communication, radar and drones; fabless, with production at GlobalFoundries.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Indian Fabless |
+| **Parent Company** | None (Indian-origin) |
+| **Founded** | 2024 |
+| **India Headcount** | Not publicly disclosed |
+| **Locations** | Bengaluru |
+| **Product Focus** | RF front-end chips and GaAs power amplifiers for wireless infrastructure, satcom, radar and drones |
+| **Application Domains** | Telecom, Satcom, Defence, RF |
+| **Design Scope** | Full chip |
+| **Node Sophistication** | Not applicable / not disclosed |
+| **DLI Support** | — |
+| **C2S Project** | — |
+
+### Design Scores
+
+| | Score | Made up of |
+|---|---|---|
+| **Ambition** | <span class="complexity-bar" title="Ambition: 4/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment"></span></span> 4/5 | Domain difficulty 4, IP ownership 4 |
+| **Progress** | <span class="complexity-bar" title="Progress: 5/5"><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span><span class="complexity-segment filled"></span></span> 5/5 | Design completeness 5, market readiness 5 |
+
+**Why these scores**
+
+- **Domain difficulty 4/5:** RF front-end and GaAs power amplifiers for base stations, satcom and radar.
+- **IP ownership 4/5:** Owns the RF product line and IP bought from Renesas in 2024; how much is new Indian design is not disclosed.
+- **Design completeness 5/5:** Ships production RF chips, made at GlobalFoundries.
+- **Market readiness 5/5:** Over 40 million RF chips shipped in 2026 (PIB, Dec 2026), though much of the product line came from Renesas.
+
+## Sources
+
+- [PIB: Design Pillar launch under Semicon 2.0 (Axiro shipped 40M+ RF chips)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
+- [Murugappa Group: Axiro launches fabless design centre in Bengaluru](https://www.murugappa.com/uploads/Axiro_launches_fabless_semiconductor_design_centre_in_Bengaluru_April_28_2025_ba6bd77106.pdf) (28 Apr 2025)
+- [EE Herald: Axiro opens fabless design center in Bengaluru](https://www.eeherald.com/section/news/p20250416nwaxiro.html) (16 Apr 2025)
+
+---
+
+::: {.callout-note}
+## Have an update about this firm?
+Spotted something wrong or out of date? [**Suggest a correction for Axiro Semiconductor**](https://github.com/pranaykotas/india-semiconductor-tracker/issues/new?template=design-firm-update.yml&title=%5BDesign%5D%3A%20Correction%20for%20Axiro%20Semiconductor&firm-name=Axiro%20Semiconductor&category=Indian%20Fabless&update-type=Correction%20to%20existing%20data) (opens a short GitHub form with this firm filled in), or [use our Google form](https://forms.gle/FDESu4jRksmr7FTk7).
+:::
+
+<a href="../design.html" class="btn btn-primary">Back to Design Tracker</a>
