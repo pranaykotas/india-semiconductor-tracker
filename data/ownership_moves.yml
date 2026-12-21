@@ -69,6 +69,30 @@ moves:
     title: Ceremorphic official website
     date: null
 
+- id: sima-ai
+  name: SiMa.ai
+  direction: Left India
+  move: Incorporated abroad
+  year: 2018
+  counterparty: Headquartered in San Jose
+  counterparty_hq: United States
+  state_support: null
+  design_id: null
+  note: Edge-AI chipmaker founded by Krishna Rangasayee (NIT Warangal graduate, ex-Xilinx and Groq). Opened a Bengaluru
+    design centre in 2021 that leads hardware and software development; reports describe its engineering as heavily
+    concentrated in India. Raised a $150M Series C at a reported $1.45B valuation in September 2026 (about $500M in total),
+    with no Indian investor named.
+  sources:
+  - url: https://thedeeptechin.substack.com/p/simaai-an-edge-ai-chipmaker-with
+    title: SiMa.ai, an Edge-AI Chipmaker With Deep Bengaluru Roots, Becomes a $1.45 Billion Unicorn (DeepTech India)
+    date: '2026-09-30'
+  - url: https://iot.electronicsforu.com/headlines/sima-ai-announces-new-design-centre-in-bengaluru/
+    title: SiMa.ai announces new design centre in Bengaluru (Electronics For You)
+    date: '2021-01-29'
+  - url: https://in.marketscreener.com/insider/KRISHNA-RANGASAYEE-A0QCBD/
+    title: Krishna Rangasayee profile (MarketScreener)
+    date: null
+
 - id: steradian
   name: Steradian Semiconductors
   direction: Left India
