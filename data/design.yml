@@ -63,7 +63,7 @@ design_firms:
   parent_company: null
   parent_hq: null
   founded: 2024
-  india_headcount: null
+  india_headcount: 100
   locations:
   - city: Bengaluru
     state: Karnataka
@@ -75,7 +75,7 @@ design_firms:
   - Data Centre
   - HPC
   design_scope: Full chip
-  node_sophistication: null
+  node_sophistication: 2nm (planned)
   design_score:
     ip_ownership: 5
     design_completeness: 1
@@ -87,10 +87,12 @@ design_firms:
     grant_inr: null
   narrative:
     significance: Founded December 2024 in Bengaluru by ex-Intel and ex-AMD engineers Dheemanth Nagaraj (CEO), Ashok Jagannathan,
-      Srikanth Nimmagadda and Rajesh Vivekanandham, with Vinod Dham ('Father of the Pentium') as founding advisor. Raised
-      an $8M seed round led by Peak XV Partners (January 2026). At the Semicon 2.0 design-pillar launch (December 2026), PIB
-      said it "chose to flip as an Indian company", citing Semicon 2.0, and is building a data-centre AI GPU; inference chip
-      first, then a training GPU. Not a DLI beneficiary. Pre-silicon.
+      Srikanth Nimmagadda and Rajesh Vivekanandham, with Vinod Dham as founding advisor. Raised an $8M seed round led by Peak
+      XV Partners (January 2026). At the Semicon 2.0 design-pillar launch (18 December 2026) the CEO said the firm had been
+      advised to incorporate abroad for access to capital and markets, but after meeting MeitY leadership "pivoted" and is
+      "now an Indian company"; PIB described this as a flip. Plans a 2nm data-centre AI GPU with advanced packaging, which
+      it says needs about $250M, aiming to hand over its first GPU in 2H 2028. About 100 staff. Not a DLI beneficiary; introduced
+      at the event as a likely Semicon 2.0 design-pillar applicant. Pre-silicon.
     what_it_designs: Full-stack AI compute platform — custom GPU hardware plus software stack including compilers, libraries,
       system software, and AI frameworks.
   sources:
@@ -106,6 +108,9 @@ design_firms:
   - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
     title: 'PIB: Design Pillar launch under Semicon 2.0 (Agrani Labs flip)'
     date: '2026-12-19'
+  - url: https://www.youtube.com/watch?v=XBzV9ZHjqeQ
+    title: 'MeitY: Launch of Pillar 1 (Design) under Semicon 2.0 (event video, 18 Dec 2026)'
+    date: '2026-12-18'
   website: https://agranilabs.com
   score_notes:
     ip_ownership: Building its own GPU architecture and software stack from scratch.
@@ -119,13 +124,13 @@ design_firms:
   parent_company: null
   parent_hq: null
   founded: 2024
-  india_headcount: null
+  india_headcount: 160
   locations:
   - city: Bengaluru
     state: Karnataka
     lat: 12.97
     lon: 77.75
-  product_focus: RF front-end chips and GaAs power amplifiers for wireless infrastructure, satcom, radar and drones
+  product_focus: 'RF chips: GaN power amplifiers and beamformers for wireless infrastructure, space, aerospace and defence'
   application_domains:
   - Telecom
   - Satcom
@@ -141,9 +146,9 @@ design_firms:
   score_notes:
     ip_ownership: Owns the RF product line and IP bought from Renesas in 2024; how much is new Indian design is not disclosed.
     design_completeness: Ships production RF chips, made at GlobalFoundries.
-    domain_difficulty: RF front-end and GaAs power amplifiers for base stations, satcom and radar.
-    market_readiness: Over 40 million RF chips shipped in 2026 (PIB, Dec 2026), though much of the product line came from
-      Renesas.
+    domain_difficulty: High-power GaN power amplifiers and beamformers on BiCMOS, GaAs and GaN processes.
+    market_readiness: About 40 million RF chips shipped, in 2025 per the company at the launch event (PIB said 2026); much
+      of the product line came from Renesas.
   dli:
     approved: false
     product: null
@@ -151,8 +156,8 @@ design_firms:
   narrative:
     significance: Set up in December 2024 as a subsidiary of CG Power and Industrial Solutions (Murugappa Group), which also
       runs the CG Semi OSAT at Sanand. Bought Renesas's RF components business (IP, assets and staff) and opened a fabless
-      design centre in Bengaluru in April 2025; CG Power has invested about $36M. Presented at the Semicon 2.0 design-pillar
-      launch (December 2026) as a deep-tech company, not a DLI beneficiary.
+      design centre in Bengaluru in April 2025; CG Power has invested about $36M. About 200 staff, 160 in Bengaluru and 40
+      in San Diego. Presented at the Semicon 2.0 design-pillar launch (December 2026) as a deep-tech company, not a DLI beneficiary.
     what_it_designs: RF chips and GaAs power amplifiers for wireless infrastructure, satellite communication, radar and drones;
       fabless, with production at GlobalFoundries.
   sources:
@@ -165,6 +170,9 @@ design_firms:
   - url: https://www.eeherald.com/section/news/p20250416nwaxiro.html
     title: 'EE Herald: Axiro opens fabless design center in Bengaluru'
     date: '2025-04-16'
+  - url: https://www.youtube.com/watch?v=XBzV9ZHjqeQ
+    title: 'MeitY: Launch of Pillar 1 (Design) under Semicon 2.0 (event video, 18 Dec 2026)'
+    date: '2026-12-18'
   website: null
 - id: signalchip
   name: Signalchip

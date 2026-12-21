@@ -6,7 +6,7 @@ date: last-modified
 
 ::: {.callout-tip}
 ## Why This Matters
-Founded December 2024 in Bengaluru by ex-Intel and ex-AMD engineers Dheemanth Nagaraj (CEO), Ashok Jagannathan, Srikanth Nimmagadda and Rajesh Vivekanandham, with Vinod Dham ('Father of the Pentium') as founding advisor. Raised an $8M seed round led by Peak XV Partners (January 2026). At the Semicon 2.0 design-pillar launch (December 2026), PIB said it "chose to flip as an Indian company", citing Semicon 2.0, and is building a data-centre AI GPU; inference chip first, then a training GPU. Not a DLI beneficiary. Pre-silicon.
+Founded December 2024 in Bengaluru by ex-Intel and ex-AMD engineers Dheemanth Nagaraj (CEO), Ashok Jagannathan, Srikanth Nimmagadda and Rajesh Vivekanandham, with Vinod Dham as founding advisor. Raised an $8M seed round led by Peak XV Partners (January 2026). At the Semicon 2.0 design-pillar launch (18 December 2026) the CEO said the firm had been advised to incorporate abroad for access to capital and markets, but after meeting MeitY leadership "pivoted" and is "now an Indian company"; PIB described this as a flip. Plans a 2nm data-centre AI GPU with advanced packaging, which it says needs about $250M, aiming to hand over its first GPU in 2H 2028. About 100 staff. Not a DLI beneficiary; introduced at the event as a likely Semicon 2.0 design-pillar applicant. Pre-silicon.
 :::
 
 ## What does this firm design?
@@ -20,12 +20,12 @@ Full-stack AI compute platform — custom GPU hardware plus software stack inclu
 | **Category** | Indian Fabless |
 | **Parent Company** | None (Indian-origin) |
 | **Founded** | 2024 |
-| **India Headcount** | Not publicly disclosed |
+| **India Headcount** | ~100 |
 | **Locations** | Bengaluru |
 | **Product Focus** | AI GPUs |
 | **Application Domains** | AI, Data Centre, HPC |
 | **Design Scope** | Full chip |
-| **Node Sophistication** | Not applicable / not disclosed |
+| **Node Sophistication** | 2nm (planned) |
 | **DLI Support** | — |
 | **C2S Project** | — |
 
@@ -49,6 +49,7 @@ Full-stack AI compute platform — custom GPU hardware plus software stack inclu
 - [Agrani Labs official website](https://agranilabs.com)
 - [AI Semiconductor Startup Agrani Labs Secures USD 8 Mn Seed Funding (Entrepreneur India)](https://india.entrepreneur.com/news-and-trends/ai-semiconductor-startup-agrani-labs-secures-usd-8-mn-seed/502266) (29 Jan 2026)
 - [PIB: Design Pillar launch under Semicon 2.0 (Agrani Labs flip)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
+- [MeitY: Launch of Pillar 1 (Design) under Semicon 2.0 (event video, 18 Dec 2026)](https://www.youtube.com/watch?v=XBzV9ZHjqeQ) (18 Dec 2026)
 
 ---
 

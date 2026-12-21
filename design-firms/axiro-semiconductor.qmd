@@ -6,7 +6,7 @@ date: last-modified
 
 ::: {.callout-tip}
 ## Why This Matters
-Set up in December 2024 as a subsidiary of CG Power and Industrial Solutions (Murugappa Group), which also runs the CG Semi OSAT at Sanand. Bought Renesas's RF components business (IP, assets and staff) and opened a fabless design centre in Bengaluru in April 2025; CG Power has invested about $36M. Presented at the Semicon 2.0 design-pillar launch (December 2026) as a deep-tech company, not a DLI beneficiary.
+Set up in December 2024 as a subsidiary of CG Power and Industrial Solutions (Murugappa Group), which also runs the CG Semi OSAT at Sanand. Bought Renesas's RF components business (IP, assets and staff) and opened a fabless design centre in Bengaluru in April 2025; CG Power has invested about $36M. About 200 staff, 160 in Bengaluru and 40 in San Diego. Presented at the Semicon 2.0 design-pillar launch (December 2026) as a deep-tech company, not a DLI beneficiary.
 :::
 
 ## What does this firm design?
@@ -20,9 +20,9 @@ RF chips and GaAs power amplifiers for wireless infrastructure, satellite commun
 | **Category** | Indian Fabless |
 | **Parent Company** | None (Indian-origin) |
 | **Founded** | 2024 |
-| **India Headcount** | Not publicly disclosed |
+| **India Headcount** | ~160 |
 | **Locations** | Bengaluru |
-| **Product Focus** | RF front-end chips and GaAs power amplifiers for wireless infrastructure, satcom, radar and drones |
+| **Product Focus** | RF chips: GaN power amplifiers and beamformers for wireless infrastructure, space, aerospace and defence |
 | **Application Domains** | Telecom, Satcom, Defence, RF |
 | **Design Scope** | Full chip |
 | **Node Sophistication** | Not applicable / not disclosed |
@@ -38,16 +38,17 @@ RF chips and GaAs power amplifiers for wireless infrastructure, satellite commun
 
 **Why these scores**
 
-- **Domain difficulty 4/5:** RF front-end and GaAs power amplifiers for base stations, satcom and radar.
+- **Domain difficulty 4/5:** High-power GaN power amplifiers and beamformers on BiCMOS, GaAs and GaN processes.
 - **IP ownership 4/5:** Owns the RF product line and IP bought from Renesas in 2024; how much is new Indian design is not disclosed.
 - **Design completeness 5/5:** Ships production RF chips, made at GlobalFoundries.
-- **Market readiness 5/5:** Over 40 million RF chips shipped in 2026 (PIB, Dec 2026), though much of the product line came from Renesas.
+- **Market readiness 5/5:** About 40 million RF chips shipped, in 2025 per the company at the launch event (PIB said 2026); much of the product line came from Renesas.
 
 ## Sources
 
 - [PIB: Design Pillar launch under Semicon 2.0 (Axiro shipped 40M+ RF chips)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749) (19 Dec 2026)
 - [Murugappa Group: Axiro launches fabless design centre in Bengaluru](https://www.murugappa.com/uploads/Axiro_launches_fabless_semiconductor_design_centre_in_Bengaluru_April_28_2025_ba6bd77106.pdf) (28 Apr 2025)
 - [EE Herald: Axiro opens fabless design center in Bengaluru](https://www.eeherald.com/section/news/p20250416nwaxiro.html) (16 Apr 2025)
+- [MeitY: Launch of Pillar 1 (Design) under Semicon 2.0 (event video, 18 Dec 2026)](https://www.youtube.com/watch?v=XBzV9ZHjqeQ) (18 Dec 2026)
 
 ---
 
