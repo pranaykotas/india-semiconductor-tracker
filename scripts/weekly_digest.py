@@ -135,6 +135,17 @@ section above. Every facility must be accounted for — do not leave any out.
 
 Rules:
 - Every claim must cite a URL from the search results above. No invented sources.
+- Each result shows its Google News date and whether the ORIGINAL publish date was
+  verified. Google News dates are re-indexing dates: old PIB releases and old
+  stories regularly reappear with this week's date. A result marked "ORIGINAL
+  PUBLISH DATE UNVERIFIED" goes under "Likely updates needed" or "New ISM
+  approvals / new facilities" ONLY if at least two different outlets in these
+  results report the same specific event (same company and same event), or a
+  verified-date result confirms it. Otherwise it goes under "Possibly relevant",
+  labelled "(date unverified — may be an old story)".
+- Generic PIB headlines recur for different events (e.g. "Cabinet approves one more
+  semiconductor unit" was used in 2024 and 2025). A headline that names no company,
+  place or figure is never evidence of a new approval on its own.
 - Do not infer updates that aren't in the results.
 - YAML schema: id, name, company, partners[], location, type, category,
   investment.total_inr, status, status_detail, delay_confirmed,
@@ -292,6 +303,10 @@ def fetch_article_info(url: str) -> tuple[str, datetime | None]:
             if len(chunk) >= 5120:
                 break
         text = chunk.decode("utf-8", errors="ignore")
+        # PIB pages carry no meta date, only "Posted On: 19 DEC 2026 7:12PM"
+        m = re.search(r"Posted On:\s*(\d{1,2} [A-Za-z]{3} \d{4})", text)
+        if m:
+            return resolved, datetime.strptime(m.group(1).title(), "%d %b %Y").replace(tzinfo=timezone.utc)
         for pattern in patterns:
             m = re.search(pattern, text, re.IGNORECASE)
             if m:
@@ -306,6 +321,29 @@ def fetch_article_info(url: str) -> tuple[str, datetime | None]:
     except Exception:
         pass
     return resolved, None
+
+
+# PIB press-release IDs (PRID) rise steadily, about 400-500 a day. A PIB link whose
+# PRID is far below today's estimated PRID is an old release that Google News has
+# re-dated. Anchor: PRID 2351749 was posted on 2026-12-19.
+PIB_ANCHOR_PRID = 2351749
+PIB_ANCHOR_DATE = datetime(2026, 12, 19, tzinfo=timezone.utc)
+PIB_PRIDS_PER_DAY = 400  # conservative (low) rate, so recent releases are never dropped
+
+
+def is_old_pib_release(url: str, max_age_days: int = 30) -> bool:
+    """True if the URL is a PIB release clearly older than about max_age_days.
+
+    Uses the low daily rate, so the estimate of today's PRID errs low and a
+    genuinely recent release is never dropped; only clearly old ones are.
+    """
+    m = re.search(r"pib\.gov\.in/.*PRID=(\d+)", url, re.IGNORECASE)
+    if not m:
+        return False
+    prid = int(m.group(1))
+    days_since_anchor = (datetime.now(timezone.utc) - PIB_ANCHOR_DATE).days
+    estimated_today = PIB_ANCHOR_PRID + days_since_anchor * PIB_PRIDS_PER_DAY
+    return prid < estimated_today - max_age_days * PIB_PRIDS_PER_DAY
 
 
 def fetch_snippets(queries: list[str], max_results: int = 3) -> str:
@@ -351,8 +389,19 @@ def fetch_snippets(queries: list[str], max_results: int = 3) -> str:
                 resolved_url, actual_date = fetch_article_info(link)
                 if actual_date and actual_date < cutoff:
                     continue  # old article re-surfaced by aggregator
+                if is_old_pib_release(resolved_url):
+                    continue  # old PIB release re-indexed with a fresh date
 
-                lines.append(f"  - {title} ({date_label})")
+                # Google News dates are when Google (re)indexed a story, not when
+                # it was published. Old PIB releases and re-reports regularly come
+                # back with this week's date. If the original publish date could
+                # not be confirmed, say so, so the synthesis step treats the item
+                # as low-confidence instead of as news.
+                if actual_date:
+                    verified = f"published {actual_date.strftime('%Y-%m-%d')}, verified"
+                else:
+                    verified = "ORIGINAL PUBLISH DATE UNVERIFIED"
+                lines.append(f"  - {title} (Google News date {date_label}; {verified})")
                 lines.append(f"    URL: {resolved_url}")
                 found += 1
 

@@ -1,0 +1,44 @@
+---
+title: "CUMI — Silicon Carbide Substrate Wafer Plant (with Infineon)"
+subtitle: "Materials & Substrates"
+date: last-modified
+---
+
+::: {.callout-tip}
+## Why This Matters
+Carborundum Universal (CUMI, Murugappa Group) plans to make 200 mm silicon-carbide substrate wafers in India with Infineon's technology: about $141M over five years, through a new wholly owned subsidiary. The project depends on Semicon 2.0 funding; CUMI applied to MeitY's Digital India Corporation on 10 December 2026, and the €7M licence fee to Infineon (plus royalties on third-party sales) is payable only once funding is approved. Infineon has signed a long-term volume purchase agreement for qualified wafers. The site, capacity and start date have not been disclosed; the map shows CUMI's Chennai headquarters. The companies call it the largest planned SiC substrate plant in India. It is an Indian group licensing foreign chip-materials technology, the opposite direction to Infineon's purchase of C2i Semiconductors in October 2026.
+:::
+
+## What does this facility supply?
+
+200 mm silicon-carbide substrate wafers, the starting material for SiC power chips used in EV drivetrains and chargers, renewable energy, rail and data-centre power. Infineon supplies its Cold Split wafer-splitting technology and crystal-growth know-how.
+
+## Key Facts
+
+| | |
+|---|---|
+| **Category** | Materials & Substrates |
+| **Parent Company** | None (Indian-origin) |
+| **Location** | Chennai, Tamil Nadu |
+| **Investment** | $141M |
+| **Status** | Announced |
+| **Supplies** | General / not tied to one facility |
+
+## Project Timeline
+
+- **10 Dec 2026** — CUMI and Infineon sign partnership, technology-transfer, licence and long-term purchase agreements for a 200 mm SiC substrate plant; CUMI applies for Semicon 2.0 support
+
+## Sources
+
+- [CUMI, Infineon plan $141 million SiC wafer plant in India (Technode Global)](https://technode.global/2026/12/14/cumi-infineon-141-million-sic-wafer-plant-india/) (14 Dec 2026)
+- [Infineon and CUMI partner on SiC substrate wafer manufacturing in India (Semiconductor Today)](https://semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml) (11 Dec 2026)
+- [CUMI partners with Infineon to manufacture SiC substrate wafers in India (Evertiq)](https://evertiq.com/news/2026-12-11-cumi-partners-with-infineon-to-manufacture-sic-substrate-wafers-in-india) (11 Dec 2026)
+
+---
+
+::: {.callout-note}
+## Have an update about this facility?
+If you have new information, a correction, or a source to add, please [submit it via our form](https://forms.gle/FDESu4jRksmr7FTk7) or [open a GitHub Issue](https://github.com/pranaykotas/india-semiconductor-tracker/issues/new/choose).
+:::
+
+<a href="../equipment.html" class="btn btn-primary">Back to Equipment & Materials</a>
