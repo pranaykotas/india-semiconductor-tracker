@@ -142,6 +142,19 @@ for (x in sp_raw$signposts) {
   for (u in x$updates %||% list()) check_date("signposts.yml", x$id, "updates.date", u$date)
 }
 
+# ---- ownership_moves.yml ----------------------------------------------------
+om <- read_yaml("data/ownership_moves.yml")$moves
+invisible(check_unique_ids("ownership_moves.yml", om))
+for (x in om) {
+  check_required("ownership_moves.yml", x$id, x, c("id", "name", "direction", "move", "year", "counterparty", "note", "sources"))
+  check_enum("ownership_moves.yml", x$id, "direction", x$direction, c("Left India", "Came to India", "Stayed Indian"))
+  check_enum("ownership_moves.yml", x$id, "move", x$move,
+             c("Foreign acquisition", "Incorporated abroad", "Reverse flip", "Indian acquisition"))
+  if (!is.null(x$design_id) && !(x$design_id %in% des_ids))
+    err("ownership_moves.yml", x$id, sprintf("design_id '%s' is not a design.yml id", x$design_id))
+  check_sources("ownership_moves.yml", x$id, x$sources)
+}
+
 # ---- Report -----------------------------------------------------------------
 if (length(errors)) {
   cat(sprintf("Data validation FAILED with %d error(s):\n\n", length(errors)))

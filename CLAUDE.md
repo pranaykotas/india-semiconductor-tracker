@@ -29,6 +29,7 @@ install.packages(c("yaml", "dplyr", "tidyr", "leaflet", "DT", "ggplot2", "ggrepe
 - **All facility data** lives in a single file: `data/facilities.yml`
 - **Design firm data** in `data/design.yml` — Indian fabless firms, DLI beneficiaries, GCC design centres, and EDA & IP providers (separate schema from facilities)
 - **Equipment & materials data** in `data/equipment_materials.yml` — semiconductor equipment makers, gas/chemical suppliers, and materials/substrate producers with their own India investment (added Sept 2026, covers Semicon 2.0's "equipment & materials" pillar; distinct from facilities.yml and design.yml)
+- **Ownership moves** in `data/ownership_moves.yml` — verified cases of Indian chip-design firms that left India (foreign acquisition, incorporated abroad), came to India (reverse flip, Indian purchase of foreign assets) or stayed Indian through a sale. Rendered as "Stayed or Left?" on `design.qmd`; counters survivorship bias in official success stories. `design_id` links to `design.yml`.
 - **R helper functions** in `R/helpers.R` — loads YAML, computes complexity scores, generates HTML for popups/badges
 - **7 main pages + individual profile pages:** Map & Overview (`index.qmd`), Timeline (`timeline.qmd`), Technology Nodes (`nodes.qmd`), Chip Design (`design.qmd`), Equipment & Materials (`equipment.qmd`), Policy & Budget (`budget.qmd`), About (`about.qmd`)
 - **Individual facility pages** in `facilities/` — generated from YAML by `Rscript R/generate_facility_pages.R`

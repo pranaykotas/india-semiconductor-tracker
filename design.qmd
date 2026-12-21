@@ -306,6 +306,51 @@ DT::datatable(services, escape = FALSE, rownames = FALSE,
 
 ---
 
+## Stayed or Left? Who Owns Indian Chip Design
+
+Policy showcases tend to feature firms that chose India. A fair picture also counts the ones that did not: Indian-built chip-design firms bought by foreign companies, and Indian founders who incorporated abroad from day one. Semicon 2.0's design pillar requires supported firms to stay majority-owned by Indian citizens or OCIs (on a fully diluted basis) and to keep IP and design files in India, so these moves matter for the scheme.
+
+```{r ownership-moves, echo=FALSE, warning=FALSE, message=FALSE}
+moves <- yaml::read_yaml("data/ownership_moves.yml")$moves
+mv <- dplyr::bind_rows(lapply(moves, function(x) tibble::tibble(
+  name = x$name, design_id = x$design_id %||% NA_character_,
+  direction = x$direction, move = x$move, year = x$year,
+  counterparty = x$counterparty, state_support = x$state_support %||% "—",
+  note = x$note, src = x$sources[[1]]$url
+)))
+n_left <- sum(mv$direction == "Left India")
+n_in   <- sum(mv$direction != "Left India")
+```
+
+Of the `r nrow(mv)` verified cases below, **`r n_left` left India** and **`r n_in` came to or stayed in India**. The list undercounts departures: firms incorporated abroad from the start rarely appear in any Indian list or scheme record. Know of a case? [Open a GitHub Issue](https://github.com/pranaykotas/india-semiconductor-tracker/issues/new/choose).
+
+```{r ownership-table, echo=FALSE, warning=FALSE, message=FALSE}
+dir_badge <- function(d) {
+  col <- c("Left India" = "#B23A48", "Came to India" = "#2E7D32", "Stayed Indian" = "#1565C0")[d]
+  sprintf('<span style="background:%s;color:#fff;padding:2px 7px;border-radius:3px;font-size:0.8em;white-space:nowrap">%s</span>', col, d)
+}
+mv_tbl <- mv %>%
+  arrange(direction != "Left India", desc(year)) %>%
+  mutate(
+    Firm = ifelse(is.na(design_id), name,
+                  paste0('<a href="design-firms/', design_id, '.html">', name, '</a>')),
+    Direction = dir_badge(direction),
+    Move = move,
+    Year = year,
+    `Buyer / new home` = counterparty,
+    `State support` = state_support,
+    Note = paste0(note, ' <a href="', src, '">[source]</a>')
+  ) %>%
+  select(Firm, Direction, Move, Year, `Buyer / new home`, `State support`, Note)
+
+DT::datatable(mv_tbl, escape = FALSE, rownames = FALSE,
+  options = list(pageLength = 15, dom = 't', ordering = FALSE,
+                 columnDefs = list(list(width = "40%", targets = 6))),
+  class = "display compact stripe")
+```
+
+---
+
 ## City-wise Concentration
 
 ```{r city-chart, echo=FALSE, warning=FALSE, message=FALSE, fig.height=4}

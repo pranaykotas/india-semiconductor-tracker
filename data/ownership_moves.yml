@@ -1,0 +1,162 @@
+# Who owns Indian chip design? Verified cases of Indian-founded chip-design firms
+# (or India-built design teams) whose ownership or domicile moved — out of India,
+# into India, or stayed Indian through a sale. Shown on design.qmd ("Stayed or Left?").
+#
+# Inclusion bar: a product/IP design firm (not a pure design-services firm), with the
+# move confirmed by the acquirer's or company's own announcement or by two reports.
+# This list undercounts "Left India": firms incorporated abroad from day one rarely
+# appear in any Indian list. Add cases as they are verified.
+#
+# direction: Left India | Came to India | Stayed Indian
+# move:      Foreign acquisition | Incorporated abroad | Reverse flip | Indian acquisition
+# design_id: optional link to a data/design.yml id (profile page)
+
+moves:
+- id: cosmic-circuits
+  name: Cosmic Circuits
+  direction: Left India
+  move: Foreign acquisition
+  year: 2013
+  counterparty: Cadence Design Systems
+  counterparty_hq: United States
+  state_support: null
+  design_id: null
+  note: Bengaluru analog and mixed-signal IP firm (40nm/28nm cores). About 100 of ~150 staff moved to Cadence; the IC
+    business was spun off to existing shareholders. Price reported at about $62M by one source; others say undisclosed.
+  sources:
+  - url: https://design-reuse.com/news/32111/cadence-cosmic-circuits-acquisition.html
+    title: Cadence Completes Acquisition of Cosmic Circuits (Design & Reuse)
+    date: '2013-05-23'
+  - url: https://www.barandbench.com/law-firms/dealstreet/jsa-and-king-stubb-help-cadence-design-buy-out-cosmic-circuits-62-million
+    title: JSA and King Stubb help Cadence buy out Cosmic Circuits (Bar & Bench)
+    date: null
+
+- id: redpine-signals
+  name: Redpine Signals (connectivity business)
+  direction: Left India
+  move: Foreign acquisition
+  year: 2020
+  counterparty: Silicon Labs
+  counterparty_hq: United States
+  state_support: null
+  design_id: null
+  note: Silicon Labs bought Redpine's Wi-Fi and Bluetooth business, its Hyderabad development centre (~200 staff) and
+    patent portfolio for $308M in cash. Founder Venkat Mattela went on to found Ceremorphic, also listed here.
+  sources:
+  - url: https://news.silabs.com/2020-04-28-Silicon-Labs-Completes-Acquisition-of-Redpine-Signals-Connectivity-Business-Expanding-Its-IoT-Wireless-Technology-Leadership
+    title: Silicon Labs Completes Acquisition of Redpine Signals' Connectivity Business
+    date: '2020-04-28'
+  - url: https://news.silabs.com/2020-03-12-Silicon-Labs-to-Expand-Leading-IoT-Wireless-Platform-with-Acquisition-of-Redpine-Signals-Connectivity-Business
+    title: Silicon Labs to acquire Redpine Signals' connectivity business
+    date: '2020-03-12'
+
+- id: ceremorphic
+  name: Ceremorphic
+  direction: Left India
+  move: Incorporated abroad
+  year: 2020
+  counterparty: Headquartered in San Jose
+  counterparty_hq: United States
+  state_support: null
+  design_id: null
+  note: Founded in April 2020 by Hyderabad-born Venkat Mattela (formerly of Redpine Signals). US-headquartered, with its
+    development centre in Hyderabad (about 140 staff in 2022). An example of the route Agrani Labs was advised to take.
+  sources:
+  - url: https://www.aninews.in/news/business/business/ceremorphic-bets-big-on-india-and-unveils-its-first-development-centre-in-hyderabad20220125164135/
+    title: Ceremorphic unveils its first development centre in Hyderabad (ANI)
+    date: '2022-01-25'
+  - url: https://ceremorphic.com/
+    title: Ceremorphic official website
+    date: null
+
+- id: steradian
+  name: Steradian Semiconductors
+  direction: Left India
+  move: Foreign acquisition
+  year: 2022
+  counterparty: Renesas Electronics
+  counterparty_hq: Japan
+  state_support: null
+  design_id: null
+  note: Bengaluru 4D imaging-radar startup founded in 2016; became a wholly owned Renesas subsidiary in October 2022.
+    Price not disclosed.
+  sources:
+  - url: https://www.renesas.com/en/about/newsroom/renesas-completes-acquisition-steradian
+    title: Renesas Completes Acquisition of Steradian
+    date: '2022-10-17'
+  - url: https://www.renesas.com/en/about/newsroom/renesas-acquire-steradian-expand-its-reach-radar-market
+    title: Renesas to Acquire Steradian to Expand Its Reach in the Radar Market
+    date: '2022-08-31'
+
+- id: c2i
+  name: C2i Semiconductors
+  direction: Left India
+  move: Foreign acquisition
+  year: 2026
+  counterparty: Infineon Technologies
+  counterparty_hq: Germany
+  state_support: PDLI grant
+  design_id: c2i-semiconductors
+  note: Largest DLI project by outlay (₹83.75 crore). Founded in 2024; acquired two years later (announced August, completed October 2026). Whether the DLI
+    domestic-status condition was enforced, or support recovered, has not been made public.
+  sources:
+  - url: https://technode.global/2026/10/12/infineon-completes-c2i-acquisition-ai-data-center-power-india/
+    title: Infineon completes C2i acquisition (Technode Global)
+    date: '2026-10-12'
+  - url: https://yourstory.com/2026/08/germanys-infineon-is-acquiring-bengaluru-based-c2i-semiconductors
+    title: Germany's Infineon is acquiring Bengaluru's C2i Semiconductors (YourStory)
+    date: null
+
+- id: saankhya
+  name: Saankhya Labs
+  direction: Stayed Indian
+  move: Indian acquisition
+  year: 2022
+  counterparty: Tejas Networks (Tata group)
+  counterparty_hq: India
+  state_support: PDLI grant
+  design_id: saankhya-labs
+  note: Tejas Networks bought a 64.4% stake. A sale that kept a pioneering Indian fabless firm in Indian hands.
+  sources:
+  - url: https://www.lightreading.com/business-management/tata-s-tejas-networks-to-acquire-majority-stake-in-saankhya-labs
+    title: Tata's Tejas Networks to acquire majority stake in Saankhya Labs (Light Reading)
+    date: null
+
+- id: axiro
+  name: Axiro Semiconductor
+  direction: Came to India
+  move: Indian acquisition
+  year: 2024
+  counterparty: CG Power (Murugappa Group)
+  counterparty_hq: India
+  state_support: null
+  design_id: axiro-semiconductor
+  note: The reverse of the usual direction. CG Power's new subsidiary bought Renesas's RF components business (IP, assets
+    and staff) and opened a Bengaluru design centre in April 2025; 160 of ~200 staff are in Bengaluru.
+  sources:
+  - url: https://www.murugappa.com/uploads/Axiro_launches_fabless_semiconductor_design_centre_in_Bengaluru_April_28_2025_ba6bd77106.pdf
+    title: 'Murugappa Group: Axiro launches fabless design centre in Bengaluru'
+    date: '2025-04-28'
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Design Pillar launch under Semicon 2.0'
+    date: '2026-12-19'
+
+- id: agrani
+  name: Agrani Labs
+  direction: Came to India
+  move: Reverse flip
+  year: 2026
+  counterparty: Indian company
+  counterparty_hq: India
+  state_support: null
+  design_id: agrani-labs
+  note: PIB calls it a "flip" to India. At the Semicon 2.0 launch the founders said they had been advised to incorporate
+    abroad and chose India instead after meeting MeitY. Whether a foreign holding company existed and was unwound is not
+    public. Its ~$250M GPU plan will test whether it can stay majority Indian-owned on a fully diluted basis.
+  sources:
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749
+    title: 'PIB: Design Pillar launch under Semicon 2.0 (Agrani Labs flip)'
+    date: '2026-12-19'
+  - url: https://www.youtube.com/watch?v=XBzV9ZHjqeQ
+    title: 'MeitY: Launch of Pillar 1 (Design) under Semicon 2.0 (event video, 18 Dec 2026)'
+    date: '2026-12-18'
