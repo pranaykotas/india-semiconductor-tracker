@@ -235,6 +235,18 @@ def resolve_google_news_url(url: str) -> str:
     if "news.google.com" not in url:
         return url
 
+    # Strategy 0: googlenewsdecoder (pinned in weekly-digest.yml). Google News
+    # switched to opaque article IDs that strategies 1 and 2 can no longer decode;
+    # this package asks Google's own endpoint for the real URL. Optional import so
+    # the script still runs (with unresolved links) if the package breaks.
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        result = gnewsdecoder(url, interval=1)
+        if result.get("success") and result.get("decoded_url"):
+            return result["decoded_url"]
+    except Exception:
+        pass
+
     # Strategy 1: decode base64 blob — older Google News format embeds URL directly
     match = re.search(r"news\.google\.com/(?:rss/)?articles/([^?&/]+)", url)
     if match:
@@ -300,7 +312,7 @@ def fetch_article_info(url: str) -> tuple[str, datetime | None]:
         chunk = b""
         for data in resp.iter_content(chunk_size=1024):
             chunk += data
-            if len(chunk) >= 5120:
+            if len(chunk) >= 60000:  # date meta tags often sit past the first few KB
                 break
         text = chunk.decode("utf-8", errors="ignore")
         # PIB pages carry no meta date, only "Posted On: 19 DEC 2026 7:12PM"
@@ -399,6 +411,10 @@ def fetch_snippets(queries: list[str], max_results: int = 3) -> str:
                 # as low-confidence instead of as news.
                 if actual_date:
                     verified = f"published {actual_date.strftime('%Y-%m-%d')}, verified"
+                elif re.search(r"pib\.gov\.in/.*PRID=\d+", resolved_url, re.IGNORECASE):
+                    # PIB blocks scrapers, but its release number already passed
+                    # the is_old_pib_release() check above, so it is recent
+                    verified = "recent PIB release (by release number), verified"
                 else:
                     verified = "ORIGINAL PUBLISH DATE UNVERIFIED"
                 lines.append(f"  - {title} (Google News date {date_label}; {verified})")
