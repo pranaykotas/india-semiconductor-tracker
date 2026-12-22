@@ -15,6 +15,14 @@ website:
   description: "Tracking semiconductor facilities and chip design across India"
   favicon: "images/favicon.svg"
   site-url: "https://fabs.pranaykotas.com"
+  # Social-media preview card (regenerate with: Rscript R/make_og_image.R)
+  image: "images/og-card.png"
+  image-alt: "Map of India with semiconductor fabs, OSATs, chip-design hubs and suppliers marked"
+  open-graph:
+    image-width: 1200
+    image-height: 630
+  twitter-card:
+    card-style: summary_large_image
 
   navbar:
     background: "#620d3c"
